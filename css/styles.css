@@ -1,0 +1,493 @@
+/* USE FOR CUSTOM STYLE AND LAYOUT: */
+/* Add or adjust banners for organization */
+/* modern-normalize is taking care of the box-sizing,
+   which is still a standard way to design */
+
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    UTILITIES
+* * * * * * * * * * * * * * * * * * * * * * * * */
+/* Screen Reader Only */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+img {
+    display: block;
+    max-inline-size: 100%;
+    border-radius: 1rem;
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    TYPOGRAPHY
+    For larger projects, consider using a type scale:
+    https://baseline.is/tools/type-scale-generator/
+* * * * * * * * * * * * * * * * * * * * * * * * */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a {
+    font-family: "Racing Sans One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p,
+ul,
+li {
+    line-height: 1.5rem;
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    MAIN
+* * * * * * * * * * * * * * * * * * * * * * * * */
+
+body {
+    background-image: url("../images/Blue-ripple-water.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+main {
+    margin: 0 auto;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    border: 1.5px solid black;
+    box-shadow: 2px 2px 2px black;
+    width: 90%;
+
+    background-color: rgb(10, 196, 224);
+}
+
+main > * {
+    background-color: white;
+}
+
+/*
+
+Index
+
+*/
+
+.title {
+    border: 1px solid black;
+    border-radius: 1rem;
+    width: fit-content;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    padding: 1rem;
+    animation: fade-in 1s 0.3s backwards;
+}
+
+.welcome-content {
+    margin: 1rem;
+    padding: 4rem;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    display: flex;
+    flex-flow: column wrap;
+    align-items: left;
+    min-width: auto;
+    animation: fade-in 1s 0.6s backwards;
+}
+
+.welcome-content img {
+    min-width: 300px;
+}
+
+.welcome-content figcaption {
+    text-align: center;
+}
+
+.centered {
+    margin: 1rem 25rem 2rem 25rem;
+    text-align: center;
+}
+
+/*
+
+INSIDE PAGES
+
+*/
+
+header {
+    margin-bottom: 1rem;
+}
+
+.content {
+    margin-bottom: 2rem;
+    padding: 3rem;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    animation: fade-in 1s 0.6s backwards;
+}
+
+.content-bottom {
+    padding: 4rem;
+    display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.content-bottom h3 {
+    border-top: 3px solid black;
+    padding-top: 1rem;
+}
+
+.bottom-image {
+    margin: 1rem auto;
+}
+
+iframe {
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px black;
+}
+
+.reference-end {
+    text-align: right;
+}
+
+.references {
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: left;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    animation: fade-in 1s 0.6s backwards;
+}
+
+.references ul {
+    list-style-type: none;
+}
+
+.references a {
+    text-decoration: none;
+    color: black;
+}
+
+.references a:hover {
+    color: rgb(10, 196, 224);
+    text-decoration: underline;
+}
+
+/*
+
+FOOTER
+
+*/
+footer {
+    background-image: url("../images/background-footer.jpeg");
+    background-position: center;
+    background-size: cover;
+    border-top: 2px solid rgb(10, 196, 224);
+    box-shadow: 4px 0 8px rgba(11, 45, 114, 1);
+    padding: 6rem 2rem;
+    background-color: rgb(246, 231, 188);
+}
+
+footer ul {
+    margin: 0 auto;
+    border: 1px solid black;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    padding: 1rem;
+    background-color: white;
+    width: fit-content;
+    list-style-type: none;
+    text-align: center;
+}
+
+footer li {
+    padding: 0.5rem;
+}
+/************************************************/
+
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    COMPONENTS
+* * * * * * * * * * * * * * * * * * * * * * * * */
+
+/*
+    IMAGES
+*/
+
+.mission-image {
+    margin: 0 auto;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    width: 50%;
+}
+
+.welcome-content-gallery {
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+.gallery {
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    width: 40%;
+    text-align: center;
+    background-color: rgb(10, 196, 224);
+    animation: fade-in 1s 1s backwards;
+}
+
+.bottom-image {
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+    max-width: 500px;
+    max-height: 475px;
+}
+
+.freestyle {
+    background-image: url("../images/Freestyle-Home.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 475px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.backstroke {
+    background-image: url("../images/Backstroke-Homepage.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 475px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.backstroke-arms {
+    background-image: url("../images/Backstroke-arms.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 300px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.breaststroke {
+    background-image: url("../images/breaststroke-Homepage.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 475px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.breaststroke-arms {
+    background-image: url("../images/Breaststroke-arms.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 300px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.butterfly {
+    background-image: url("../images/Butterfly-Homepage.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 300px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.butterfly-arms {
+    background-image: url("../images/Butterfly-arms.jpeg");
+    background-position: center;
+    background-size: cover;
+    min-width: 500px;
+    min-height: 300px;
+    width: 100%;
+    border-radius: 1rem;
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+/*
+    LINKS
+*/
+.gallery a {
+    text-decoration: none;
+    color: rgb(246, 231, 188);
+}
+.gallery:hover {
+    transform: scale(0.95);
+    transition: all 0.5s;
+    animation: fade-in 1s;
+}
+
+.gallery a:hover {
+    color: black;
+}
+
+.footer-link a {
+    text-decoration: none;
+    color: black;
+}
+
+.footer-link a:hover {
+    text-decoration: underline;
+    color: rgba(11, 45, 114, 1);
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    NAV
+* * * * * * * * * * * * * * * * * * * * * * * * */
+
+nav {
+    background-color: rgb(11, 45, 114);
+    box-shadow: 1px 0 3px rgba(11, 45, 114, 1);
+}
+
+.interswim-home {
+    text-decoration: none;
+    color: rgb(246, 231, 188);
+}
+.interswim-home:hover {
+    color: rgb(10, 196, 224);
+}
+.logo-brand {
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu {
+    margin: 0;
+    padding: 0 1rem;
+    border-top: 2px solid black;
+    background-color: rgb(10, 196, 224);
+    height: 0px;
+    overflow: hidden;
+    transition: height 0.3s ease-out;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 1rem 5rem;
+}
+
+.show {
+    height: 200px;
+}
+
+.menu li {
+    list-style-type: none;
+
+    & a {
+        text-decoration: none;
+        border: none;
+        color: rgb(246, 231, 188);
+        font-weight: bold;
+    }
+
+    & a:hover {
+        color: black;
+    }
+}
+
+.logo {
+    background-color: white;
+    border-radius: 80%;
+    border: 3px solid white;
+    width: 8%;
+}
+
+.menu-button {
+    width: 5%;
+}
+
+/*
+
+TRANSITIONS
+
+*/
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* * * * * * * * * * * * * * * * * * * * * * * * *
+    MEDIA QUERIES
+* * * * * * * * * * * * * * * * * * * * * * * * */
+
+/* X-Small devices (portrait phones, less than 576px) */
+/* No media query for `xs` since this is the default */
+
+/* Small devices (landscape phones, 576px and up) */
+@media (width >=576px) {
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (width >=768px) {
+    .menu {
+        flex-direction: row;
+        align-items: center;
+    }
+    .show {
+        height: 50px;
+    }
+
+    .content {
+        flex-direction: row;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (width >=992px) {
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (width >=1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (width >=1400px) {
+}

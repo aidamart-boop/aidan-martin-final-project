@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>INTERSWIM: Lesson Guide to Swimming</title>
+        <!-- add your own favicon - https://favicon.io/ -->
+        <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+        <!-- reset default browser stylesheet -->
+        <link rel="stylesheet" href="css/modern-normalize.css" />
+        <!-- add google font and other resources here -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Racing+Sans+One&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- custom styles -->
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <nav>
+            <div class="logo-brand">
+                <img src="images/Interswim-Logo.png" alt="logo" class="logo" />
+                <a class="interswim-home" href="index.html"
+                    >I N T E R S W I M</a
+                >
+                <p class="menu-button" id="menu-button">
+                    <img src="images/Menu-Icon.svg" alt="menu button" />
+                </p>
+            </div>
+            <ul class="menu" id="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="freestyle.html">Freestyle</a></li>
+                <li><a href="backstroke.html">Backstroke</a></li>
+                <li><a href="breaststroke.html">Breaststroke</a></li>
+                <li><a href="butterfly.html">Butterfly</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1 class="title">Homepage</h1>
+            <header class="welcome-content">
+                <h2>Welcome to InterSwim!</h2>
+                <p>
+                    This is a website that introduces the four main strokes that
+                    are taught throughout the world! These strokes are also used
+                    in competitive swim meets and in the olympics! Each page
+                    introduced in the navigation bar or below this page is
+                    dedicated to its own swimming stroke. Each page will break
+                    down the specific techniques needed to complete the full
+                    stroke, including the kick, arms, and drills.
+                    <strong
+                        >There is also an endurance challnege at the very end of
+                        each inside page!</strong
+                    >
+                </p>
+                <figure>
+                    <img
+                        class="mission-image"
+                        src="images/Mission-Image.jpeg"
+                        alt="children waving hello underwater"
+                    />
+                </figure>
+                <figcaption>
+                    This website is dedicated to those who want to learn these
+                    strokes (adults and children alike).
+                </figcaption>
+            </header>
+            <article class="welcome-content">
+                <h2>Our Mission</h2>
+                <p>
+                    Our hope is that this website reaches around the world to
+                    help teach newcoming intermediate swimmers these strokes and
+                    master them quickly! We know that not everyone has
+                    accessibility or affordability for swim instructors or to be
+                    in a swim club. That is why InterSwim is here for quick and
+                    sufficient detail for each stroke mastery online.
+                </p>
+            </article>
+            <div class="welcome-content-gallery">
+                <h2 class="centered">Strokes</h2>
+                <figure class="gallery">
+                    <a href="freestyle.html"
+                        ><img
+                            src="images/Freestyle-Home.jpeg"
+                            alt="Swimmer doing Freestyle"
+                        />
+                        Freestyle
+                    </a>
+                </figure>
+                <figure class="gallery">
+                    <a href="backstroke.html"
+                        ><img
+                            src="images/Backstroke-Homepage.jpeg"
+                            alt="Swimmer doing Backstroke"
+                        />
+                        Backstroke
+                    </a>
+                </figure>
+                <figure class="gallery">
+                    <a href="Breaststroke.html"
+                        ><img
+                            src="images/Breaststroke-Homepage.jpeg"
+                            alt="Swimmer doing Breaststroke"
+                        />
+                        Breaststroke
+                    </a>
+                </figure>
+                <figure class="gallery">
+                    <a href="butterfly.html"
+                        ><img
+                            src="images/Butterfly-Homepage.jpeg"
+                            alt="Swimmer doing Butterfly"
+                        />
+                        Butterfly
+                    </a>
+                </figure>
+            </div>
+        </main>
+        <footer class="footer-link">
+            <ul>
+                <li>
+                    Follow me on
+                    <a href="https://www.linkedin.com/in/aidan-martin-iub/"
+                        >LinkedIn!
+                    </a>
+                </li>
+                <li>
+                    <a href="references.html">References</a>
+                </li>
+            </ul>
+        </footer>
+
+        <!-- JavaScript for Verical Navigation -->
+        <script>
+            function toggleDropdown() {
+                document.querySelector("#menu").classList.toggle("show");
+            }
+            document
+                .querySelector("#menu-button")
+                .addEventListener("click", toggleDropdown);
+        </script>
+    </body>
+</html>
